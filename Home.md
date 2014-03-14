@@ -1,1 +1,1 @@
-Welcome to the SharpAvi wiki!
+This is the mirror of the project on [CodePlex](https://sharpavi.codeplex.com). Look there for all docs.
