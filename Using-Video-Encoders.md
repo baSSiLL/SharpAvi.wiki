@@ -71,7 +71,7 @@ var threadSafeEncoder = new SingleThreadedVideoEncoderWrapper(() => new Mpeg4Vid
 ```
 This is particularly useful for [asynchronous writing](Asynchronous-Writing) scenarios.
 
-## Even more
+# Even more
 
 The [EncodingStreamFactory](/baSSiLL/SharpAvi/blob/master/SharpAvi/Codecs/EncodingStreamFactory.cs) class contains extension methods for `AviWriter` which make the creation of encoding streams even simpler:
 ```cs
