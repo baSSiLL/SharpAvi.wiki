@@ -40,7 +40,7 @@ stream.BitsPerPixel = BitsPerPixel.Bpp32;
 
 Now you are ready to write the frames. AVI expects uncompressed data in format of standard Windows DIB, that is bottom-up bitmap of the specified bit-depth. For each frame, put its data in byte array and call `IAviVideoStream.WriteFrame()`.
 ```cs
-var frameData = new byte[stream.Width * stream.Height * 4](stream.Width-_-stream.Height-_-4);
+var frameData = new byte[stream.Width * stream.Height * 4];
 while (/* !finished */)
 {
     // fill frameData with image
